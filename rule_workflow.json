@@ -87,7 +87,10 @@
                                                 "acronimo": "${ipa_ref.output.result.company.acronimo}",
                                                 "sitoIstituzionale": "${ipa_ref.output.result.company.sitoIstituzionale}",
                                                 "sorgente": "${ipa_ref.output.result.company.sorgente}",
-                                                "queryExpression": "{idResult: .idResult, id: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente}"
+                                                "denominazioneComune": "${ipa_ref.output.result.company.comune}",
+                                                "denominazioneUnitaSovracomunale": "${ipa_ref.output.result.company.provincia}",
+                                                "denominazioneRegione": "${ipa_ref.output.result.company.regione}",
+                                                "queryExpression": "{idResult: .idResult, id: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, denominazioneComune: .denominazioneComune, denominazioneUnitaSovracomunale: .denominazioneUnitaSovracomunale, denominazioneRegione: .denominazioneRegione}"
                                             },
                                             "type": "JSON_JQ_TRANSFORM"
                                         },
@@ -243,7 +246,10 @@
                                                                         "sitoIstituzionale": "${ipa_ref.output.result.company.sitoIstituzionale}",
                                                                         "idIpa": "${ipa_ref.output.result.company.idIpa}",
                                                                         "sorgente": "${ipa_ref.output.result.company.sorgente}",
-                                                                        "queryExpression": "{id: .idIpa, idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }"
+                                                                        "denominazioneComune": "${ipa_ref.output.result.company.comune}",
+                                                                        "denominazioneUnitaSovracomunale": "${ipa_ref.output.result.company.provincia}",
+                                                                        "denominazioneRegione": "${ipa_ref.output.result.company.regione}",
+                                                                        "queryExpression": "{id: .idIpa, idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, denominazioneComune: .denominazioneComune, denominazioneUnitaSovracomunale: .denominazioneUnitaSovracomunale, denominazioneRegione: .denominazioneRegione }"
                                                                     },
                                                                     "type": "JSON_JQ_TRANSFORM",
                                                                     "optional": true,
