@@ -4,7 +4,7 @@
     "accessPolicy": {},
     "name": "rule_detail_workflow",
     "description": "Rule Detail Workflow",
-    "version": 2,
+    "version": 3,
     "tasks": [
         {
             "name": "Crawler Child Type Sub Workflow",
@@ -322,7 +322,7 @@
                                                                                                                         },
                                                                                                                         "subWorkflowParam": {
                                                                                                                           "name": "rule_detail_child_workflow",
-                                                                                                                          "version": 2
+                                                                                                                          "version": 3
                                                                                                                         },                
                                                                                                                         "type": "SUB_WORKFLOW"
                                                                                                                     }
@@ -352,7 +352,7 @@
                                                                                                                                 "force_jsoup": "${workflow.input.force_jsoup}"
                                                                                                                               },
                                                                                                                               "name": "rule_detail_child_workflow",
-                                                                                                                              "version": 2
+                                                                                                                              "version": 3
                                                                                                                             }
                                                                                                                       },
                                                                                                                       "type": "START_WORKFLOW"
@@ -627,7 +627,7 @@
                                                                                     },
                                                                                     "subWorkflowParam": {
                                                                                       "name": "rule_detail_child_workflow",
-                                                                                      "version": 2
+                                                                                      "version": 3
                                                                                     },                
                                                                                     "type": "SUB_WORKFLOW"
                                                                                 }
@@ -657,7 +657,7 @@
                                                                                             "force_jsoup": "${workflow.input.force_jsoup}"
                                                                                           },
                                                                                           "name": "rule_detail_child_workflow",
-                                                                                          "version": 2
+                                                                                          "version": 3
                                                                                         }
                                                                                   },
                                                                                   "type": "START_WORKFLOW"

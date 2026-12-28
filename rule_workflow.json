@@ -4,7 +4,7 @@
     "accessPolicy": {},
     "name": "rule_workflow",
     "description": "Rule Workflow",
-    "version": 3,
+    "version": 4,
     "tasks": [
         {
             "name": "Companies Present",
@@ -187,7 +187,7 @@
                                                         },
                                                         "subWorkflowParam": {
                                                             "name": "rule_detail_workflow",
-                                                            "version": 2
+                                                            "version": 3
                                                         },
                                                         "type": "SUB_WORKFLOW",
                                                         "optional": true
@@ -278,7 +278,7 @@
                                                                                 "force_jsoup": "${workflow.input.force_jsoup}"
                                                                             },
                                                                             "name": "rule_detail_child_workflow",
-                                                                            "version": 2
+                                                                            "version": 3
                                                                         }
                                                                     },
                                                                     "type": "START_WORKFLOW",
@@ -400,7 +400,7 @@
                                                         },
                                                         "subWorkflowParam": {
                                                             "name": "rule_detail_workflow",
-                                                            "version": 2
+                                                            "version": 3
                                                         },
                                                         "type": "SUB_WORKFLOW",
                                                         "optional": true

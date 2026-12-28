@@ -48,7 +48,7 @@ curl -X POST $4/api/workflow -H 'Content-type:application/json' \
 --data '{
   "name": "crawler_result_failed",
   "correlationId": "crawler_result_failed",  
-  "version": 2,
+  "version": 3,
   "input": {
     "status": "'$5'",
     "codice_ipa": "%",

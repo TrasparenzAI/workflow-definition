@@ -4,7 +4,7 @@
     "accessPolicy": {},
     "name": "rule_detail_child_html_source_workflow",
     "description": "Rule Detail Child HTML Source Workflow",
-    "version": 2,
+    "version": 3,
     "tasks": [
         {
             "name": "Child Rule",
@@ -359,7 +359,7 @@
                                                                         },
                                                                         "subWorkflowParam": {
                                                                             "name": "rule_detail_child_workflow",
-                                                                            "version": 2
+                                                                            "version": 3
                                                                         },
                                                                         "type": "SUB_WORKFLOW",
                                                                         "retryCount": 0
