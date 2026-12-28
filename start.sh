@@ -36,7 +36,7 @@ curl -X POST $4/api/workflow -H 'Content-type:application/json' \
 --data '{
   "name": "crawler_amministrazione_trasparente",
   "correlationId": "crawler_amministrazione_trasparente",  
-  "version": 2,
+  "version": 5,
   "input": {
     "page_size": 2000,
     "codice_categoria": "",

@@ -4,7 +4,7 @@
     "accessPolicy": {},
     "name": "rule_detail_workflow",
     "description": "Rule Detail Workflow",
-    "version": 2,
+    "version": 3,
     "tasks": [
         {
             "name": "Crawler Child Type Sub Workflow",
@@ -175,6 +175,9 @@
                                                                                                     "acronimo": "${workflow.input.ipa.acronimo}",
                                                                                                     "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                                                                                                     "sorgente": "${workflow.input.ipa.sorgente}",
+                                                                                                    "comune": "${workflow.input.ipa.denominazioneComune}",
+                                                                                                    "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                                                                                                    "regione": "${workflow.input.ipa.denominazioneRegione}",
                                                                                                     "realUrl": "${crawler_html_source_ref.output.response.body.realUrl}",
                                                                                                     "objectBucket": "${crawler_html_source_ref.output.response.body.objectBucket}",
                                                                                                     "objectId": "${crawler_html_source_ref.output.response.body.objectId}",
@@ -187,7 +190,7 @@
                                                                                                     "ruleName": "${workflow.input.rule_name}",
                                                                                                     "error_message": "${crawler_html_source_ref.output.response.body.message}",
                                                                                                     "length": "${crawler_html_source_ref.output.response.body.length}",
-                                                                                                    "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, status: 400, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, ruleName: .ruleName }"
+                                                                                                    "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, status: 400, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, ruleName: .ruleName }"
                                                                                                 },
                                                                                                 "type": "JSON_JQ_TRANSFORM"
                                                                                             },
@@ -235,6 +238,9 @@
                                                                                                     "acronimo": "${workflow.input.ipa.acronimo}",
                                                                                                     "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                                                                                                     "sorgente": "${workflow.input.ipa.sorgente}",
+                                                                                                    "comune": "${workflow.input.ipa.denominazioneComune}",
+                                                                                                    "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                                                                                                    "regione": "${workflow.input.ipa.denominazioneRegione}",
                                                                                                     "realUrl": "${crawler_html_source_ref.output.response.body.realUrl}",
                                                                                                     "objectBucket": "${crawler_html_source_ref.output.response.body.objectBucket}",
                                                                                                     "objectId": "${crawler_html_source_ref.output.response.body.objectId}",
@@ -254,7 +260,7 @@
                                                                                                     "error_message": "${crawler_html_source_ref.output.response.body.message}",
                                                                                                     "length": "${crawler_html_source_ref.output.response.body.length}",
                                                                                                     "where": "${rule_html_source_ref.output.response.body.where}",
-                                                                                                    "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, url: .url, ruleName: .ruleName, term: .term, content: .content, status: .status, score: .score, workflowId: .parent_workflow_id, leaf: .leaf, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, where: .where }"
+                                                                                                    "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, url: .url, ruleName: .ruleName, term: .term, content: .content, status: .status, score: .score, workflowId: .parent_workflow_id, leaf: .leaf, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, where: .where }"
                                                                                                 },
                                                                                                 "type": "JSON_JQ_TRANSFORM"
                                                                                             },
@@ -316,7 +322,7 @@
                                                                                                                         },
                                                                                                                         "subWorkflowParam": {
                                                                                                                           "name": "rule_detail_child_workflow",
-                                                                                                                          "version": 2
+                                                                                                                          "version": 3
                                                                                                                         },                
                                                                                                                         "type": "SUB_WORKFLOW"
                                                                                                                     }
@@ -346,7 +352,7 @@
                                                                                                                                 "force_jsoup": "${workflow.input.force_jsoup}"
                                                                                                                               },
                                                                                                                               "name": "rule_detail_child_workflow",
-                                                                                                                              "version": 2
+                                                                                                                              "version": 3
                                                                                                                             }
                                                                                                                       },
                                                                                                                       "type": "START_WORKFLOW"
@@ -399,6 +405,9 @@
                                                                                     "acronimo": "${workflow.input.ipa.acronimo}",
                                                                                     "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                                                                                     "sorgente": "${workflow.input.ipa.sorgente}",
+                                                                                    "comune": "${workflow.input.ipa.denominazioneComune}",
+                                                                                    "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                                                                                    "regione": "${workflow.input.ipa.denominazioneRegione}",
                                                                                     "realUrl": "${crawler_html_source_ref.output.response.body.realUrl}",
                                                                                     "objectBucket": "${crawler_html_source_ref.output.response.body.objectBucket}",
                                                                                     "objectId": "${crawler_html_source_ref.output.response.body.objectId}",
@@ -412,7 +421,7 @@
                                                                                     "ruleName": "${workflow.input.rule_name}",
                                                                                     "error_message": "${crawler_html_source_ref.output.response.body.message}",
                                                                                     "length": "${crawler_html_source_ref.output.response.body.length}",
-                                                                                    "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, ruleName: .ruleName }"
+                                                                                    "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, ruleName: .ruleName }"
                                                                                 },
                                                                                 "type": "JSON_JQ_TRANSFORM"
                                                                             },
@@ -467,11 +476,14 @@
                                                                             "acronimo": "${workflow.input.ipa.acronimo}",
                                                                             "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                                                                             "sorgente": "${workflow.input.ipa.sorgente}",
+                                                                            "comune": "${workflow.input.ipa.denominazioneComune}",
+                                                                            "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                                                                            "regione": "${workflow.input.ipa.denominazioneRegione}",
                                                                             "status": "407",
                                                                             "ruleName": "${workflow.input.rule_name}",
                                                                             "parent_workflow_id": "${workflow.input.parent_workflow_id}",
                                                                             "workflow_child_id": "${workflow.workflowId}",
-                                                                            "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, ruleName: .ruleName}"
+                                                                            "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, ruleName: .ruleName}"
                                                                         },
                                                                         "type": "JSON_JQ_TRANSFORM",
                                                                         "startDelay": 0,
@@ -531,6 +543,9 @@
                                                                 "acronimo": "${workflow.input.ipa.acronimo}",
                                                                 "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                                                                 "sorgente": "${workflow.input.ipa.sorgente}",
+                                                                "comune": "${workflow.input.ipa.denominazioneComune}",
+                                                                "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                                                                "regione": "${workflow.input.ipa.denominazioneRegione}",
                                                                 "realUrl": "${crawler_http_stream_ref.output.response.body.realUrl}",
                                                                 "objectBucket": "${crawler_http_stream_ref.output.response.body.objectBucket}",
                                                                 "objectId": "${crawler_http_stream_ref.output.response.body.objectId}",
@@ -550,7 +565,7 @@
                                                                 "error_message": "${rule_http_stream_ref.output.response.body.message}",
                                                                 "length": "${crawler_http_stream_ref.output.response.body.length}",
                                                                 "where": "${rule_http_stream_ref.output.response.body.where}",
-                                                                "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, url: .url, ruleName: .ruleName, term: .term, content: .content, status: .status, score: .score, workflowId: .parent_workflow_id, leaf: .leaf, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, where: .where }"
+                                                                "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, url: .url, ruleName: .ruleName, term: .term, content: .content, status: .status, score: .score, workflowId: .parent_workflow_id, leaf: .leaf, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, where: .where }"
                                                             },
                                                             "type": "JSON_JQ_TRANSFORM"
                                                         },
@@ -612,7 +627,7 @@
                                                                                     },
                                                                                     "subWorkflowParam": {
                                                                                       "name": "rule_detail_child_workflow",
-                                                                                      "version": 2
+                                                                                      "version": 3
                                                                                     },                
                                                                                     "type": "SUB_WORKFLOW"
                                                                                 }
@@ -642,7 +657,7 @@
                                                                                             "force_jsoup": "${workflow.input.force_jsoup}"
                                                                                           },
                                                                                           "name": "rule_detail_child_workflow",
-                                                                                          "version": 2
+                                                                                          "version": 3
                                                                                         }
                                                                                   },
                                                                                   "type": "START_WORKFLOW"
@@ -695,6 +710,9 @@
                                                 "acronimo": "${workflow.input.ipa.acronimo}",
                                                 "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                                                 "sorgente": "${workflow.input.ipa.sorgente}",
+                                                "comune": "${workflow.input.ipa.denominazioneComune}",
+                                                "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                                                "regione": "${workflow.input.ipa.denominazioneRegione}",
                                                 "realUrl": "${crawler_http_stream_ref.output.response.body.realUrl}",
                                                 "objectBucket": "${crawler_http_stream_ref.output.response.body.objectBucket}",
                                                 "objectId": "${crawler_http_stream_ref.output.response.body.objectId}",
@@ -708,7 +726,7 @@
                                                 "workflow_child_id": "${workflow.workflowId}",
                                                 "error_message": "${crawler_http_stream_ref.output.response.body.message}",
                                                 "length": "${crawler_http_stream_ref.output.response.body.length}",
-                                                "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, ruleName: .ruleName}"
+                                                "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, realUrl: .realUrl, storageData: {objectBucket: .objectBucket, objectId: .objectId, objectResult: .objectResult, screenshotBucket: .screenshotBucket, screenshotId: .screenshotId, screenshotResult: .screenshotResult}, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, length: .length, ruleName: .ruleName}"
                                             },
                                             "type": "JSON_JQ_TRANSFORM"
                                         },
@@ -763,11 +781,14 @@
                                         "acronimo": "${workflow.input.ipa.acronimo}",
                                         "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                                         "sorgente": "${workflow.input.ipa.sorgente}",
+                                        "comune": "${workflow.input.ipa.denominazioneComune}",
+                                        "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                                        "regione": "${workflow.input.ipa.denominazioneRegione}",
                                         "status": "407",
                                         "ruleName": "${workflow.input.rule_name}",
                                         "parent_workflow_id": "${workflow.input.parent_workflow_id}",
                                         "workflow_child_id": "${workflow.workflowId}",
-                                        "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, ruleName: .ruleName}"
+                                        "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, status: .status, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, ruleName: .ruleName}"
                                     },
                                     "type": "JSON_JQ_TRANSFORM"
                                 },
@@ -818,11 +839,14 @@
                             "acronimo": "${workflow.input.ipa.acronimo}",
                             "sitoIstituzionale": "${workflow.input.ipa.sitoIstituzionale}",
                             "sorgente": "${workflow.input.ipa.sorgente}",
+                            "comune": "${workflow.input.ipa.denominazioneComune}",
+                            "provincia": "${workflow.input.ipa.denominazioneUnitaSovracomunale}",
+                            "regione": "${workflow.input.ipa.denominazioneRegione}",
                             "parent_workflow_id": "${workflow.input.parent_workflow_id}",
                             "ruleName": "${workflow.input.rule_name}",
                             "workflow_child_id": "${workflow.workflowId}",
                             "error_message": "URL del Sito Istituzionale non presente in IPA",
-                            "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente }, status: 500, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, ruleName: .ruleName}"
+                            "queryExpression": "{id: .id, company: {idIpa: .idIpa, codiceIpa: .codiceIpa, denominazioneEnte: .denominazioneEnte, codiceFiscaleEnte: .codiceFiscaleEnte, tipologia: .tipologia, codiceCategoria: .codiceCategoria, codiceNatura: .codiceNatura, acronimo: .acronimo, sitoIstituzionale: .sitoIstituzionale, sorgente: .sorgente, comune: .comune, provincia: .provincia, regione: .regione }, status: 500, workflowId: .parent_workflow_id, workflowChildId: .workflow_child_id, errorMessage: .error_message, ruleName: .ruleName}"
                         },
                         "type": "JSON_JQ_TRANSFORM"
                     },
